@@ -13,3 +13,9 @@ Excel
 
 ## Dataset Source
 [Netflix Movies and TV Shows (TidyTuesday / Kaggle mirror
+
+
+<img width="716" height="309" alt="Screenshot 2026-12-10 125601" src="https://github.com/user-attachments/assets/7fc7c987-c0ba-44de-9623-b5ea68210e9d" />
+<img width="709" height="266" alt="Screenshot 2026-12-10 125708" src="https://github.com/user-attachments/assets/09550f88-d576-49e5-b88a-05abc59071c5" />
+
+
